@@ -1,2 +1,3 @@
 # hindi-js
-vs-code
+code repo javascript series
+
