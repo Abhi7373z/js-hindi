@@ -1,3 +1,3 @@
-# hindi-js
+# js-hindi
 code repo javascript series
 
