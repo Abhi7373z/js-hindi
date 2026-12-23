@@ -23,21 +23,49 @@ const regularUser ={
 
 /// koi only one object hi dekhna ho tb
 
-console.log(regularUser.userFullName);
+// console.log(regularUser.userFullName);
 
- const obj1 = {1:"a",2:"b"}
- const obj2 = {3:"c",4:"d"}
-const obj3 =(obj1 , obj2)
+//  const obj1 = {1:"a",2:"b"}
+//  const obj2 = {3:"c",4:"d"}
+// const obj3 =(obj1 , obj2)
 
 
-// jb dono object ko combine krna pade 
+// // jb dono object ko combine krna pade 
 
-const obj3=Object.assign({},obj1,obj2)
+// const obj3=Object.assign({},obj1,obj2)
 
-console.log(obj3);
+// console.log(obj3);
 
-// another method is {... name , ... name }
+// // another method is {... name , ... name }
 
-const obj3 ={...obj1,...obj2}
-console.log(obj3);
+// const obj3 ={...obj1,...obj2}
+// console.log(obj3);
+
+
+
+/// when we have muntipul data show then 
+ 
+// usko hm ek aaray ke andar consider krte hai 
+
+
+const user = [
+    {
+        id :134,
+        email: 'Abhishek@ipec.com'
+
+    },
+    {
+        id :234,
+        email :"Abhinashkumar@gmail.com"
+    }
+
+]
+user[1].email
+console.log(tinderUser);
+
+console.log(Object.keys(tinderUser));
+console.log(Object.values(tinderUser));
+
+// than calcute all the value and user and all object in array store ;
+
 
