@@ -16,3 +16,7 @@ console.log(courseInstructor);
 const {courseInstructor: instructor } = course 
 console.log(instructor);
 
+// jb hame kisi code ko jectiopn mai krna ho toh simple {
+
+//} ke andar value put karete hai and api mai put karte hai aur haa api ko array [ ] ke formate mai bhi khikh sakte hai becouse iske andar bahut sare object ke form hote hai 
+
