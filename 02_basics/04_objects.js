@@ -32,13 +32,13 @@ console.log(regularUser.userFullName);
 
 // jb dono object ko combine krna pade 
 
-const obj3=Object.assign({},obj1,obj2)
+//const obj3=Object.assign({},obj1,obj2)
 
 console.log(obj3);
 
 // another method is {... name , ... name }
 
-const obj3 ={...obj1,...obj2}
+//const obj3 ={...obj1,...obj2}
 console.log(obj3);
 
 
