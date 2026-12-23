@@ -19,33 +19,33 @@ const regularUser ={
         }
     }
 }
-//console.log(regularUser);
+console.log(regularUser);
 
-/// koi only one object hi dekhna ho tb
+//koi only one object hi dekhna ho tb
 
-// console.log(regularUser.userFullName);
+console.log(regularUser.userFullName);
 
-//  const obj1 = {1:"a",2:"b"}
-//  const obj2 = {3:"c",4:"d"}
-// const obj3 =(obj1 , obj2)
-
-
-// // jb dono object ko combine krna pade 
-
-// const obj3=Object.assign({},obj1,obj2)
-
-// console.log(obj3);
-
-// // another method is {... name , ... name }
-
-// const obj3 ={...obj1,...obj2}
-// console.log(obj3);
+ const obj1 = {1:"a",2:"b"}
+ const obj2 = {3:"c",4:"d"}
+ const obj3 =(obj1 , obj2)
 
 
+// jb dono object ko combine krna pade 
 
-/// when we have muntipul data show then 
+const obj3=Object.assign({},obj1,obj2)
+
+console.log(obj3);
+
+// another method is {... name , ... name }
+
+const obj3 ={...obj1,...obj2}
+console.log(obj3);
+
+
+
+// when we have muntipul data show then 
  
-// usko hm ek aaray ke andar consider krte hai 
+//usko hm ek aaray ke andar consider krte hai 
 
 
 const user = [
