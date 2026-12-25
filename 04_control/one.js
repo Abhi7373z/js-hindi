@@ -55,4 +55,6 @@ if (loggedInFromGamil || loggedInFromGoogle) {
 }else {
     console.log("not accese");
     
-}
+} 
+
+// all are remamber 
