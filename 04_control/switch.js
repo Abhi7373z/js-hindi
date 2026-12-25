@@ -31,3 +31,7 @@ switch (month) {
         break;
 }
 //console.log(month);
+
+// incase given value is string then all case value also is string 
+
+
